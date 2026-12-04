@@ -310,6 +310,8 @@ h1, h2, h3 { line-height: 1.15; text-wrap: balance; }
 .job__head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 10px 20px; }
 .job__head h3 { font-size: 1.25rem; font-weight: 700; }
 .job__org { margin-top: 2px; color: var(--cyan); font-weight: 500; }
+.job__meta { margin-top: 2px; color: var(--muted); }
+.job__skills { margin-top: 16px; }
 .chip-date {
 	display: inline-block; padding: 5px 12px; border-radius: 999px; white-space: nowrap;
 	font-family: var(--f-mono); font-size: .82rem; color: var(--purple);
